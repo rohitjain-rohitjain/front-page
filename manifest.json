@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Front Page",
+  "version": "6.1",
+  "description": "A local news front page built from the RSS feeds of the publications you choose. Runs entirely in your browser.",
+  "action": {
+    "default_title": "Open Front Page"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "alarms"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ]
+}
